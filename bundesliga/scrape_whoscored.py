@@ -51,6 +51,10 @@ _ALIASES = {
     "usleccelecce": "lecce", "uslecce": "lecce", "cagliaricalcio": "cagliari", "bolognafc": "bologna",
     "sassuolocalcio": "sassuolo", "ussassuolo": "sassuolo", "veneziafc": "venezia", "acmonza": "monza",
     "frosinonecalcio": "frosinone", "atalantabc": "atalanta",
+    # Bundesliga proper (the lines above came over from the Serie A repo and are harmless here):
+    # WhoScored writes "Bayern Munich", "Borussia M.Gladbach", "RBL", "FC Cologne"; FotMob the German names
+    "bayernmunich": "bayernmunchen", "fcbayernmunchen": "bayernmunchen", "borussiamgladbach": "borussiamonchengladbach",
+    "monchengladbach": "borussiamonchengladbach", "rbl": "rbleipzig", "fccologne": "1koln", "cologne": "1koln", "fckoln": "1koln", "koln": "1koln",
 }
 
 
